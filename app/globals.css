@@ -1,0 +1,27 @@
+@import "tailwindcss";
+:root{color-scheme:light;
+  --bg:#F7F9FC;--surface:#FFFFFF;--card:#FFFFFF;--fg:#101827;--mut:#64748B;--mut2:#475569;--line:#E2E8F0;--line2:#CBD5E1;
+  --acc:#477FE5;--acc-ink:#2F5FC4;--acc-soft:#EAF1FD;--ok:#23866B;--ok-ink:#1B6B55;--navy:#101827}
+.theme-dark{color-scheme:dark;
+  --bg:#101827;--surface:#152036;--card:#1C293B;--fg:#F1F5F9;--mut:#94A3B8;--mut2:#B4C0D2;--line:#25324B;--line2:#34456A;
+  --acc-ink:#8DB1F3;--acc-soft:rgba(71,127,229,.16);--ok:#4FC3A1;--ok-ink:#4FC3A1}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-sans),ui-sans-serif,system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+@layer base{a{color:var(--acc-ink);text-underline-offset:3px}}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+::selection{background:var(--acc);color:#fff}
+.display{font-family:var(--font-display),Georgia,serif;font-weight:400;letter-spacing:-.015em}
+.eyebrow{font-family:var(--font-mono),ui-monospace,monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--acc-ink);font-weight:500}
+.h2{font-family:var(--font-display),Georgia,serif;font-weight:400;letter-spacing:-.015em;font-size:clamp(2rem,4.5vw,3.5rem);line-height:1.08}
+.btn{display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.8rem 1.4rem;font-size:14px;font-weight:600;text-decoration:none;transition:transform .2s,background-color .2s,border-color .2s,color .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--navy);color:#fff;border:1px solid var(--navy)}
+.btn-primary:hover{background:#1c2a44}
+.theme-dark .btn-primary{background:#fff;color:var(--navy);border-color:#fff}
+.theme-dark .btn-primary:hover{background:#E2E8F0}
+.btn-ghost{border:1px solid var(--line2);color:var(--fg)}
+.btn-ghost:hover{border-color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px}
+.skip{position:absolute;left:-999px;top:8px;z-index:200;background:#fff;color:#101827;padding:8px 14px;border-radius:8px}
+.skip:focus{left:8px}
